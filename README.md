@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 93,411 · **Forks**: 11,718 · **Open issues**: 10,786 · **Contributors**: 311
+- **Stars**: 93,440 · **Forks**: 11,723 · **Open issues**: 10,786 · **Contributors**: 311
 
 ## Totals (cumulative)
 
-- **Releases**: 33 · **Merged PRs**: 3201 · **Open PRs**: 112 · **Closed issues**: 10602 · **Open issues**: 184 · **Commits**: 6927
+- **Releases**: 33 · **Merged PRs**: 3201 · **Open PRs**: 113 · **Closed issues**: 10602 · **Open issues**: 184 · **Commits**: 6927
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 28 | 0 | 32 | 0 |
-| last60d | 2026-09-29 | 0 | 0 | 42 | 1 | 45 | 0 |
-| 90d | 2026-08-30 | 0 | 2 | 57 | 3 | 60 | 0 |
-| last180d | 2026-06-01 | 1 | 26 | 73 | 87 | 87 | 0 |
-| 360d | 2025-12-03 | 6 | 144 | 108 | 308 | 158 | 0 |
-| last720d | 2024-12-08 | 17 | 652 | 112 | 1192 | 172 | 558 |
+| 30d | 2026-10-30 | 0 | 0 | 29 | 0 | 32 | 0 |
+| last60d | 2026-09-30 | 0 | 0 | 43 | 1 | 45 | 0 |
+| 90d | 2026-08-31 | 0 | 2 | 58 | 3 | 60 | 2 |
+| last180d | 2026-06-02 | 1 | 25 | 74 | 87 | 86 | 21 |
+| 360d | 2025-12-04 | 6 | 144 | 109 | 307 | 158 | 143 |
+| last720d | 2024-12-09 | 17 | 651 | 113 | 1191 | 172 | 558 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for PaddleOCR lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:43:19Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:47:21Z._
