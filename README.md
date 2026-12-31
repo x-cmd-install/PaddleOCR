@@ -26,11 +26,11 @@ Total: **281,015** lines of code across **992** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **4 / 10**
+Overall score: **4.1 / 10**
 
 Lowest-scoring checks:
 
-- **Maintained** (1/10) — 2 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 1
+- **Maintained** (1/10) — 1 commit(s) and 1 issue activity found in the last 90 days -- score normalized to 1
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 95,179 · **Forks**: 11,861 · **Open issues**: 10,813 · **Contributors**: 311
+- **Stars**: 95,223 · **Forks**: 11,866 · **Open issues**: 10,814 · **Contributors**: 311
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 3202 · **Open PRs**: 163 · **Closed issues**: 10614 · **Open issues**: 199 · **Commits**: 6928
+- **Releases**: 34 · **Merged PRs**: 3202 · **Open PRs**: 169 · **Closed issues**: 10616 · **Open issues**: 198 · **Commits**: 6928
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 0 | 51 | 1 | 28 | 0 |
-| last60d | 2026-10-31 | 1 | 1 | 78 | 1 | 58 | 1 |
-| 90d | 2026-10-01 | 1 | 1 | 93 | 2 | 73 | 1 |
-| last180d | 2026-07-03 | 1 | 5 | 116 | 47 | 88 | 5 |
-| 360d | 2026-01-04 | 7 | 139 | 159 | 256 | 170 | 137 |
-| last720d | 2025-01-09 | 18 | 632 | 163 | 1170 | 187 | 539 |
+| 30d | 2026-12-01 | 1 | 0 | 55 | 1 | 28 | 0 |
+| last60d | 2026-11-01 | 1 | 1 | 82 | 1 | 59 | 1 |
+| 90d | 2026-10-02 | 1 | 1 | 98 | 2 | 74 | 1 |
+| last180d | 2026-07-04 | 1 | 5 | 122 | 49 | 87 | 5 |
+| 360d | 2026-01-05 | 7 | 138 | 165 | 257 | 168 | 137 |
+| last720d | 2025-01-10 | 18 | 632 | 169 | 1171 | 186 | 538 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for PaddleOCR lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:00:31Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:04:50Z._

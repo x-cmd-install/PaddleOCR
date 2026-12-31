@@ -26,11 +26,11 @@ x install PaddleOCR
 
 ## OpenSSF Scorecard 评分
 
-总评分: **4 / 10**
+总评分: **4.1 / 10**
 
 评分最低的几项:
 
-- **Maintained** (1/10) — 2 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 1
+- **Maintained** (1/10) — 1 commit(s) and 1 issue activity found in the last 90 days -- score normalized to 1
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -47,22 +47,22 @@ x install PaddleOCR
 
 ## 流行度
 
-- **Star**: 95,179 · **Fork**: 11,861 · **开放 issue**: 10,813 · **贡献者**: 311
+- **Star**: 95,223 · **Fork**: 11,866 · **开放 issue**: 10,814 · **贡献者**: 311
 
 ## 累计统计
 
-- **发布数**: 34 · **已合并 PR**: 3202 · **开放 PR**: 163 · **已关闭 issue**: 10614 · **开放 issue**: 199 · **提交数**: 6928
+- **发布数**: 34 · **已合并 PR**: 3202 · **开放 PR**: 169 · **已关闭 issue**: 10616 · **开放 issue**: 198 · **提交数**: 6928
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 0 | 51 | 1 | 28 | 0 |
-| last60d | 2026-10-31 | 1 | 1 | 78 | 1 | 58 | 1 |
-| 90d | 2026-10-01 | 1 | 1 | 93 | 2 | 73 | 1 |
-| last180d | 2026-07-03 | 1 | 5 | 116 | 47 | 88 | 5 |
-| 360d | 2026-01-04 | 7 | 139 | 159 | 256 | 170 | 137 |
-| last720d | 2025-01-09 | 18 | 632 | 163 | 1170 | 187 | 539 |
+| 30d | 2026-12-01 | 1 | 0 | 55 | 1 | 28 | 0 |
+| last60d | 2026-11-01 | 1 | 1 | 82 | 1 | 59 | 1 |
+| 90d | 2026-10-02 | 1 | 1 | 98 | 2 | 74 | 1 |
+| last180d | 2026-07-04 | 1 | 5 | 122 | 49 | 87 | 5 |
+| 360d | 2026-01-05 | 7 | 138 | 165 | 257 | 168 | 137 |
+| last720d | 2025-01-10 | 18 | 632 | 169 | 1171 | 186 | 538 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ PaddleOCR 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T07:00:32Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T07:04:51Z._
