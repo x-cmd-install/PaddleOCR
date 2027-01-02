@@ -7,7 +7,7 @@ about:
   latestVersion: "v3.8.0"
   latestRelease: "v3.8.0"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:24:56Z
+  collectedAt: 2027-01-02T06:58:36Z
 timeline:
   created: 2020-05-08
   lastCommit: 2026-12-03
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 2026-12-03
   lastPrerelease: 
 popularity:
-  star: 95259
+  star: 95298
   watcher: 568
-  fork: 11876
+  fork: 11880
   release: 34
   contributor: 311
   pullRequest: 4167
@@ -46,15 +46,15 @@ language:
 totalBytes: 6144128
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 1
     mergedPR: 0
-    openPR: 55
+    openPR: 52
     closedIssue: 1
-    openIssue: 27
+    openIssue: 26
     commit: 0
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 1
     mergedPR: 1
     openPR: 83
@@ -62,7 +62,7 @@ recent:
     openIssue: 59
     commit: 1
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 1
     mergedPR: 1
     openPR: 99
@@ -70,23 +70,23 @@ recent:
     openIssue: 74
     commit: 1
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 1
     mergedPR: 5
     openPR: 123
-    closedIssue: 49
+    closedIssue: 48
     openIssue: 87
     commit: 5
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 7
     mergedPR: 138
     openPR: 166
-    closedIssue: 255
-    openIssue: 168
+    closedIssue: 251
+    openIssue: 167
     commit: 137
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 18
     mergedPR: 632
     openPR: 170
@@ -102,7 +102,7 @@ total:
   commit: 6928
 ---
 path: /home/runner/.x-repo/github.com/PaddlePaddle/PaddleOCR
-collectedAt: 2027-01-01T07:28:31Z
+collectedAt: 2027-01-02T07:02:59Z
 loc:
   Json:
     code: 109162
